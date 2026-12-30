@@ -3,8 +3,9 @@
    itself is network-first (so updates reach players); local assets are
    cache-first. No external resources exist — three.js is vendored in
    assets/three.module.js.
-   v1: first publish. */
-var CACHE = "santa-sled-delivery-v1";
+   v1: first publish.
+   v2: app icon swapped to sled-icon-01 (picked Dec 30, 2026). */
+var CACHE = "santa-sled-delivery-v2";
 var SHELL = [
   "./",
   "./index.html",
