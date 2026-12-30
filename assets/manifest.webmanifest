@@ -1,0 +1,29 @@
+{
+  "name": "Santa Sled Delivery",
+  "short_name": "Santa Sled",
+  "description": "Santa Sled Delivery \u2014 fly the sled over a US suburb, a Tokyo landmarks tour and a European village, flicking presents at houses until every home's wish list is filled.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1530",
+  "theme_color": "#0b1530",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
